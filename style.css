@@ -201,6 +201,8 @@ main { padding-block: 3rem; }
 .home-research > h2 { margin-bottom: .5rem; }
 .home-research .grid { gap: 2rem 3rem; }
 .section-intro { font-size: 1.05rem; margin-bottom: 1rem; max-width: none; }
+.research-text p { font-size: 1.05rem; }
+.research-text p + p { margin-top: .9rem; }
 
 /* Timeline entries (CV, teaching) */
 .entry { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.25rem; }
