@@ -232,6 +232,20 @@ main { padding-block: 3rem; }
 .pub-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .4rem; font-size: .875rem; }
 .pub-links a::after { content: " \2197"; font-size: .8em; }
 
+/* ---------- Manifesto ---------- */
+.page-header-essay .page-header-inner { max-width: 44rem; } /* .essay plus its side padding */
+.page-header-essay h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 2.75rem); text-wrap: balance; }
+.essay {
+  max-width: 41rem; margin-inline: auto;
+  font-family: var(--font-head); font-size: 1.1875rem; line-height: 1.7;
+}
+.essay p { max-width: none; }
+.essay p + p { margin-top: 1.15rem; }
+.essay .essay-question {
+  margin-block: 2rem; padding-left: 1.25rem;
+  border-left: 3px solid var(--accent); font-size: 1.3125rem; line-height: 1.55;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border); background: var(--bg-tint);

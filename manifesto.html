@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economics and Machine Learning: A Research Manifesto | Klemens Hauzenberger</title>
+<meta name="description" content="What must a machine learn about an economy to predict how it will evolve? And what else to tell us what difference a policy made? A research manifesto by Klemens Hauzenberger.">
+<link rel="canonical" href="https://kle-hauzenberg.github.io/manifesto.html">
+<meta property="og:site_name" content="Klemens Hauzenberger">
+<meta property="og:title" content="Economics and Machine Learning: A Research Manifesto | Klemens Hauzenberger">
+<meta property="og:description" content="What must a machine learn about an economy to predict how it will evolve? And what else to tell us what difference a policy made? A research manifesto by Klemens Hauzenberger.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kle-hauzenberg.github.io/manifesto.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-brand">Klemens Hauzenberger</a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links" id="site-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="manifesto.html" class="active">Manifesto</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-header page-header-essay">
+  <div class="page-header-inner">
+    <h1>Economics and Machine Learning</h1>
+    <p>A Research Manifesto</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <article class="essay">
+
+    <p>&ldquo;If inflation stays high,&rdquo; says the governor of the central bank, &ldquo;we&rsquo;ll raise interest rates.&rdquo; Over the next few months inflation comes down. The governor leaves rates alone.</p>
+
+    <p>What did she do?</p>
+
+    <p>Well, she talked. She may have earned her year&rsquo;s salary that day.</p>
+
+    <p>Suppose you bake bread for a living. A hotel wants a year&rsquo;s supply of breakfast rolls, a thousand every morning, at a fixed price. At nine on Monday morning you pencil in thirty cents a roll. At ten the governor speaks. At eleven you quote twenty-nine.</p>
+
+    <p>A penny a roll. That&rsquo;s $3,650 a year. How much was the governor&rsquo;s doing?</p>
+
+    <p>Did you believe her and trim your estimate of next year&rsquo;s wage bill? Or did you merely believe that the baker across the street believed her? And come to think of it, didn&rsquo;t your miller call that morning with good news about the price of flour?</p>
+
+    <p>You see the difficulty. We economists make models of a world whose inhabitants are busy making models of it too. You have a theory of the governor. She has a theory of you. If I publish my theory and either of you reads it, I may have to start again.</p>
+
+    <p>I&rsquo;ve spent much of my working life in economics and machine learning. I&rsquo;d like to know what economics can tell us about the way we teach machines to learn. And I&rsquo;d like to know what machine learning can tell us about the way we do economics.</p>
+
+    <p>Suppose that at nine on Monday morning our machine had predicted that at eleven you would quote twenty-nine cents a roll. Quite an achievement. At nine you yourself thought it would be thirty.</p>
+
+    <p>Now ask the machine what you would have quoted had the governor kept quiet. &ldquo;Thirty cents,&rdquo; it replies. But suppose the good news from the miller alone would have persuaded you to quote twenty-nine. Our machine was right to the penny about the price and wrong by $3,650 about the governor.</p>
+
+    <p class="essay-question"><em>What must a machine learn about an economy to predict how it will evolve? And what else, if anything, must it learn to tell us what difference the governor&rsquo;s speech made?</em></p>
+
+    <p>We can ring up the hotel to check the price you quoted. Whom do we ring up to check the price you <em>would have</em> quoted?</p>
+
+    <p>The hotel again, I suppose. At eleven tomorrow morning. Provided, of course, that tomorrow is Monday again. What we need is <em>Groundhog Day</em>, with one small amendment to the script. Bill Murray remembers what happened the first time. You mustn&rsquo;t.</p>
+
+    <p>In a model of the economy we can arrange it. The governor speaks the first time and keeps quiet the second. The miller gets the same news about wheat both times.</p>
+
+    <p>I&rsquo;d train two machines on a thousand such pairs of Mondays and put the same two questions to each. What price will the baker quote if the governor speaks? And what price if she keeps quiet?</p>
+
+    <p>But I&rsquo;d grade their answers differently. One earns its marks for getting the prices right, the other for getting the <em>difference</em> right. You can be a cent too high on both prices and still be dead right about the governor.</p>
+
+    <p>Would the two machines learn the same economics?</p>
+
+    <p>I&rsquo;d give them another examination. I&rsquo;d keep the questions and change the economy. Suppose the central bank adopts a new inflation target. I&rsquo;d give you, your fellow bakers, and your customers time to catch on. I&rsquo;d tell the machines about the new target, too. But before showing them a single new price, I&rsquo;d ask them for their two prices again. Let&rsquo;s see how well the lessons of the old economy serve them in the new.</p>
+
+    <p>Then I&rsquo;d change the syllabus. How much economics do we have to teach the machines, and how much can they work out for themselves?</p>
+
+    <p>In our own model of the economy we can check the answers. We can even arrange for two quite different explanations to fit every observation we give a machine. I&rsquo;d give it full marks for saying, &ldquo;I can&rsquo;t tell.&rdquo;</p>
+
+    <p>&ldquo;Very good,&rdquo; I&rsquo;d reply. &ldquo;What else would we have to measure to tell the two apart?&rdquo;</p>
+
+    <p>And here the machine might teach us some economics.</p>
+
+    <p>We economists earn our keep by leaving things out. We call it abstraction and take considerable pride in it. Before the financial crisis of 2007&ndash;09, many a central bank used a model in which, for all practical purposes, it was the only bank. Try asking such a model what happens when banks stop lending to one another.</p>
+
+    <p>Had economists overlooked the possibility that bank failures could deepen a depression? In 1983 an economist named Ben Bernanke had made just that argument about the 1930s. In 2008 he was chairman of the Federal Reserve.</p>
+
+    <p>What economists know and what their models know are two different things.</p>
+
+    <p>Suppose your bank cuts your line of credit. You pay the miller a month late. The miller, somewhat to his surprise, has gone into banking. Can he afford to wait, or does he in turn put off paying the farmer?</p>
+
+    <p>I want to teach a machine the economist&rsquo;s art of leaving things out. And I want it to catch us when we&rsquo;ve left out the wrong thing.</p>
+
+    <p>Think again of Monday morning. We have the governor&rsquo;s speech at ten. We have your quote at eleven. Suppose I ask our machine how much good the speech did. I&rsquo;d be delighted if it turned to you and asked, &ldquo;What did you pencil in at nine? And at what time, exactly, did the miller call?&rdquo;</p>
+
+    <p>A price nobody paid might help explain a rise in interest rates that never happened.</p>
+
+  </article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="small muted">&copy; <span data-year>2026</span> Klemens Hauzenberger</p>
+    <ul class="footer-links">
+      <li><a href="mailto:k.hauzenberger@ml.jku.at">k.hauzenberger@ml.jku.at</a></li>
+      <li><a href="https://github.com/kle-hauzenberg" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
